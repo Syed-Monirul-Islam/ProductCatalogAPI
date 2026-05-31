@@ -1,0 +1,40 @@
+## Visual Studio Build Outputs
+## --------------------------
+[Bb]in/
+[Oo]bj/
+[Log]/
+
+## Visual Studio User Settings
+## ---------------------------
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+## .NET Core / ASP.NET Core
+## -----------------------
+project.lock.json
+project.fragment.lock.json
+artifacts/
+out/
+
+## Secrets & Local Settings (Very Important)
+## ----------------------------------------
+appsettings.Development.json
+*.secrets.json
+.json
+.env
+
+## Rider / JetBrains IDEs
+## ----------------------
+.idea/
+*.sln.iml
+
+## VS Code Settings
+## ----------------
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
